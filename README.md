@@ -1,6 +1,10 @@
 ### Muhammad Kashif
 
-Senior full-stack engineer in Islamabad (UTC+5). I build the whole system — from the interface to the infrastructure behind it. 6+ years with TypeScript, NestJS, Angular, React and Python, on AWS.
+I'm a senior full-stack engineer who builds the whole system — from the interface to the infrastructure behind it. 6+ years with TypeScript, NestJS, Angular, React and Python, on AWS.
+
+I like problems that need both a thoughtful interface and a reliable system behind it, and I lean towards clean, well-thought-out solutions over quick fixes. I do my best work where ownership is high and the product genuinely matters.
+
+Beyond shipping, I mentor junior engineers, run structured onboarding and act as a core code reviewer, because the team's quality bar matters as much as my own.
 
 Most of my work lives in private repositories, so I write it up at **[mkashif.dev](https://mkashif.dev)**: case studies with interactive architecture diagrams.
 
